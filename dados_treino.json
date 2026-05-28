@@ -1,0 +1,37 @@
+[
+  {
+    "descricao": "Compra normal — supermercado",
+    "valor": 152.30,
+    "hora": 14,
+    "parcelas": 1,
+    "distancia_media": 4.2
+  },
+  {
+    "descricao": "Compra normal — eletrônico parcelado",
+    "valor": 899.90,
+    "hora": 10,
+    "parcelas": 12,
+    "distancia_media": 8.5
+  },
+  {
+    "descricao": "Anomalia — valor absurdo e horário suspeito",
+    "valor": 28500.00,
+    "hora": 2,
+    "parcelas": 48,
+    "distancia_media": 950.0
+  },
+  {
+    "descricao": "Anomalia — horário de madrugada",
+    "valor": 210.00,
+    "hora": 3,
+    "parcelas": 2,
+    "distancia_media": 12.0
+  },
+  {
+    "descricao": "Anomalia — múltiplos indicadores suspeitos",
+    "valor": 6300.00,
+    "hora": 23,
+    "parcelas": 36,
+    "distancia_media": 310.0
+  }
+]
